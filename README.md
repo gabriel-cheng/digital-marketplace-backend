@@ -37,28 +37,6 @@ Python Back-End** e **FullStack**, incluindo:
      │   ├── aws
      │   └── ci-cd
      └── README.md
-     
-------------------------------------------------------------------------
-
-# 📐 Arquitetura da aplicação
-
-Frontend (React 19 + TypeScript)
-             |
-             v
-       API Gateway
-             |
-   ---------------------
-   |        |          |
-Products  Orders    Payments
-Service   Service   Service
-(FastAPI) (FastAPI) (Flask or FastAPI)
-
-             |
-             v
-      Notifications Service (FastAPI)
-             |
-             v
-            SQS
 
 ------------------------------------------------------------------------
 
