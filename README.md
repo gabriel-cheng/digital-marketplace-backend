@@ -23,20 +23,25 @@ Python Back-End** e **FullStack**, incluindo:
 
 # 📁 Arquitetura do Projeto
 
-    /project-root
-     ├── backend
-     │   ├── gateway-api
-     │   ├── auth-service
-     │   ├── orders-service
-     │   ├── payments-service
-     │   └── product-service
-     ├── frontend
-     │   └── react-app
-     ├── infra
-     │   ├── docker
-     │   ├── aws
-     │   └── ci-cd
-     └── README.md
+    /backend
+    /auth_service
+    /products_service
+    /orders_service
+    /payments_service
+    /notifications_service
+    /legacy_oracle_service
+    /infra          # IaC (Terraform)
+    /shared         # libs internas (DTOs, utils, config)
+    docker-compose.yml
+    /frontend
+    /src
+        /components
+        /hooks
+        /contexts
+        /api
+        /pages
+        /types
+    package.json
 
 ------------------------------------------------------------------------
 
